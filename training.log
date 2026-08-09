@@ -1,0 +1,92 @@
+NumPy 2.5.1  |  dtype = float32
+Dataset: /Users/mahdiya/Desktop/Lab Work/Seq2Seq_Attention/BBC News Summary
+
+Found cached vocab.pkl + encoded_data.npz — skipping preprocessing.
+
+Vocab: 8000 | Train: 1777 | Val: 221
+MAX_ARTICLE_LEN=400  MAX_SUMMARY_LEN=40
+Total trainable parameters: 5,831,872
+dropout=0.3  attention weight decay=0.05
+
+=== Speed Benchmark (5 real batches, forward+backward+optimizer step) ===
+Time for 5 batches: 2.53s  (0.51s/batch)
+Batches per epoch: 56
+Estimated time per epoch: 0.5 minutes
+Estimated time for 30 epochs: 0.24 hours
+
+Model re-initialized fresh (benchmark steps discarded) — ready for real training.
+Starting fresh training.
+  Epoch 1/30  Batch 0/56  loss=8.9871
+  Epoch 1/30  Batch 10/56  loss=6.9277
+  Epoch 1/30  Batch 20/56  loss=7.0462
+  Epoch 1/30  Batch 30/56  loss=6.7192
+  Epoch 1/30  Batch 40/56  loss=6.5384
+  Epoch 1/30  Batch 50/56  loss=6.6249
+
+=== Epoch 1/30 done in 0.5 min (total elapsed 0.01h) ===
+    train_loss=7.0551  val_loss=6.4836  attn: 2 distinct peaks, entropy 5.36/5.37
+
+    New best val_loss — saved to best_checkpoint.npz
+
+  Epoch 2/30  Batch 0/56  loss=6.4206
+  Epoch 2/30  Batch 10/56  loss=6.4496
+  Epoch 2/30  Batch 20/56  loss=6.4315
+  Epoch 2/30  Batch 30/56  loss=6.5920
+  Epoch 2/30  Batch 40/56  loss=6.4884
+  Epoch 2/30  Batch 50/56  loss=6.4555
+
+=== Epoch 2/30 done in 0.5 min (total elapsed 0.02h) ===
+    train_loss=6.5004  val_loss=6.4202  attn: 1 distinct peaks, entropy 5.36/5.37
+
+    New best val_loss — saved to best_checkpoint.npz
+
+  Epoch 3/30  Batch 0/56  loss=6.3588
+  Epoch 3/30  Batch 10/56  loss=6.4396
+  Epoch 3/30  Batch 20/56  loss=6.3332
+  Epoch 3/30  Batch 30/56  loss=6.4431
+  Epoch 3/30  Batch 40/56  loss=6.2602
+  Epoch 3/30  Batch 50/56  loss=6.3460
+
+=== Epoch 3/30 done in 0.5 min (total elapsed 0.02h) ===
+    train_loss=6.3907  val_loss=6.3327  attn: 1 distinct peaks, entropy 5.36/5.37
+
+    New best val_loss — saved to best_checkpoint.npz
+
+  Epoch 4/30  Batch 0/56  loss=6.2920
+  Epoch 4/30  Batch 10/56  loss=6.1979
+  Epoch 4/30  Batch 20/56  loss=6.2944
+  Epoch 4/30  Batch 30/56  loss=6.2117
+  Epoch 4/30  Batch 40/56  loss=6.2196
+  Epoch 4/30  Batch 50/56  loss=6.1901
+
+=== Epoch 4/30 done in 0.5 min (total elapsed 0.03h) ===
+    train_loss=6.2470  val_loss=6.2258  attn: 2 distinct peaks, entropy 5.26/5.37
+
+    New best val_loss — saved to best_checkpoint.npz
+
+  Epoch 5/30  Batch 0/56  loss=6.2387
+  Epoch 5/30  Batch 10/56  loss=6.0653
+  Epoch 5/30  Batch 20/56  loss=6.0251
+  Epoch 5/30  Batch 30/56  loss=6.0732
+  Epoch 5/30  Batch 40/56  loss=6.0070
+  Epoch 5/30  Batch 50/56  loss=6.0680
+
+=== Epoch 5/30 done in 0.5 min (total elapsed 0.04h) ===
+    train_loss=6.0928  val_loss=6.1405  attn: 3 distinct peaks, entropy 5.34/5.37
+
+    New best val_loss — saved to best_checkpoint.npz
+
+  Epoch 6/30  Batch 0/56  loss=5.8847
+  Epoch 6/30  Batch 10/56  loss=5.8240
+  Epoch 6/30  Batch 20/56  loss=6.0762
+  Epoch 6/30  Batch 30/56  loss=5.8789
+  Epoch 6/30  Batch 40/56  loss=5.8629
+  Epoch 6/30  Batch 50/56  loss=6.0934
+
+=== Epoch 6/30 done in 0.5 min (total elapsed 0.05h) ===
+    train_loss=5.9572  val_loss=6.0685  attn: 1 distinct peaks, entropy 4.96/5.37
+
+    New best val_loss — saved to best_checkpoint.npz
+
+  Epoch 7/30  Batch 0/56  loss=5.7357
+  Epoch 7/30  Batch 10/56  loss=5.7847
